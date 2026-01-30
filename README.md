@@ -1,4 +1,4 @@
-## [Hi everybody!](https://nicolezattarin.github.io)
+## Hi everybody!
 - 🎓 BSc in Physics @ University of Milan
 - 🎓 MSc in ICT for Internet and Multimedia @ University of Padova
 - 📈 Algo Trading Quant @ XSOR Capital
