@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <i>get a good coffee, commit, and go with the flow</i>
+</p>
+
+<p align="center">
   📫 <a href="mailto:nicole.zattarin@gmail.com">nicole.zattarin@gmail.com</a> · <a href="https://nicolezattarin.github.io">personal site</a>
 </p>
 
