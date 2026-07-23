@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <i>get a good coffee, commit, and go with the flow</i>
+  <i>grab a coffee, commit, and go with the flow</i>
 </p>
 
 <p align="center">
