@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Hello there, I'm Nicole" width="100%" />
+  <img src="assets/cover.png" alt="Timeline of public projects from 2021 to 2026" width="100%" />
 </p>
 
 <p align="center">
