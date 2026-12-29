@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:1DA1F2&height=180&section=header&text=Hello%20there,%20I'm%20Nicole%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="assets/cover.png" alt="Hello there, I'm Nicole" width="100%" />
 </p>
 
 <p align="center">
